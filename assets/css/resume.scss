@@ -150,8 +150,7 @@ h2 {
     display: flex;
     color: var(--secondary-text-color);
     justify-content: left;
-    /* Changed from flex-start to center */
-    gap: 5px;
+    gap: 0;
     font-size: 14px;
     margin-top: 20px;
     /* Increased from 10px to 40px to match second photo */
@@ -179,9 +178,11 @@ h2 {
 }
 
 .extra {
+    display: block;
     font-size: 14px;
-    padding: 1px 4px;
-    margin-left: 6px;
+    white-space: nowrap;
+    padding: 0;
+    margin: 6px 0 0 0;
 }
 
 .location-text {
@@ -216,7 +217,7 @@ h2 {
 
     .contact-nav {
         flex-wrap: wrap;
-        justify-content: center;
+        justify-content: flex-start;
         /* Changed to center to match second photo */
         text-align: left;
         /* Changed to center */

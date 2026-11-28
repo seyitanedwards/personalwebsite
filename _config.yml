@@ -3,7 +3,7 @@ email: edwardsseyitan@gmail.com
 description: >- 
  hi, I'm seyitan edwards. I'm an electrical engineering student at carleton university. welcome!
 baseurl: "" 
-url: "http://localhost:4000" 
+url: "https://seyitan.xyz" 
 
 
 # Build settings
@@ -18,7 +18,6 @@ collections:
 
 # Include directories
 include:
-  - books
   - resume
   - assets/site.webmanifest
   
